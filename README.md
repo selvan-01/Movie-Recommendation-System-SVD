@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="thumbnail47.png" width="800">
+</p>
+---
 # 🎬 Movie Recommendation System using SVD
 
 A powerful **Machine Learning-based Movie Recommendation System** that suggests similar movies using **Singular Value Decomposition (SVD)** and **cosine similarity**. This project demonstrates how dimensionality reduction can improve recommendation accuracy and performance.
@@ -110,7 +114,7 @@ pandas
 
 * 💼 LinkedIn: https://www.linkedin.com/in/senthamil45
 * 🌍 Portfolio: https://senthamill.vercel.app/
-* 💻 GitHub: https://github.com/selvan-01/Movie-Recommendation-System-SVD.git
+* 💻 GitHub: https://github.com/selvan-01
 
 ---
 
